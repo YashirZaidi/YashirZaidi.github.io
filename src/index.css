@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-parchment: #F6F4EE;
+  --color-sand: #EDE9DF;
+  --color-carbon: #121614;
+  --color-slate-ink: #555C58;
+  --color-emerald-geo: #0D6E4F;
+  --color-copper: #C85A32;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F6F4EE;
+    color: #121614;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #0D6E4F;
+    outline-offset: 3px;
+  }
+}
+
+.topo-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(18, 22, 20, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 22, 20, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.atelier-card {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(18, 22, 20, 0.1);
+  box-shadow: 0 18px 44px -18px rgba(18, 22, 20, 0.1);
+}
+
+.atelier-card:hover {
+  border-color: rgba(13, 110, 79, 0.35);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
